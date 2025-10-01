@@ -1,0 +1,73 @@
+{
+    "id": "dnd-5e-espanol",
+    "title": "DnD 5e Español",
+    "description": "Traducción y recursos en español para D&D 5e.",
+    "version": "1.0.0",
+    "compatibility": {
+      "minimum": "13",
+      "verified": "13"
+    },
+    "authors": [
+      {
+        "name": "Marcos Kukuchka"
+      }
+    ],
+    "flags": {
+      "canUpload": true
+    },
+    "packs": [
+      {
+        "name": "clases",
+        "label": "Clases",
+        "path": "packs/clases",
+        "type": "Item",
+        "folder": "DND 5e ESP/Clases",
+        "ownership": {
+          "PLAYER": "OBSERVER",
+          "ASSISTANT": "OWNER"
+        },
+        "system": "dnd5e"
+      },
+      {
+        "name": "subclases",
+        "label": "Subclases",
+        "path": "packs/subclases",
+        "type": "Item",
+        "folder": "DND 5e ESP/Subclases",
+        "ownership": {
+          "PLAYER": "OBSERVER",
+          "ASSISTANT": "OWNER"
+        },
+        "system": "dnd5e"
+      },
+      {
+        "name": "caracteristicas",
+        "label": "Características Clases y Subclases",
+        "path": "packs/caracteristicas",
+        "type": "Item",
+        "folder": "DND 5e ESP/Características",
+        "ownership": {
+          "PLAYER": "OBSERVER",
+          "ASSISTANT": "OWNER"
+        },
+        "system": "dnd5e"
+      },
+      {
+        "name": "items",
+        "label": "Items",
+        "path": "packs/items",
+        "type": "Item",
+        "folder": "DND 5e ESP/Items",
+        "ownership": {
+          "PLAYER": "OBSERVER",
+          "ASSISTANT": "OWNER"
+        },
+        "system": "dnd5e"
+      }
+    ],
+  
+    "manifest": "https://github.com/marcoskukuchka/dnd5efoundryvtt/module.json",
+    "download": "https://tu-repo.github.io/dnd-5e-espanol/dnd-5e-espanol.zip",
+    "readme": "https://tu-repo.github.io/dnd-5e-espanol/README.md"
+  }
+  
