@@ -69,5 +69,6 @@
       "flags": {}
     }
   ],
-  "description": ""
+  "description": "",
+  "manifest": "./manifest.json"
 }
